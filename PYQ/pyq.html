@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Previous Year Questions - RRB Group D</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: "class" };
+  </script>
+  <style>
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: all 0.4s ease;
+    }
+    .glass:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-slide { animation: fadeSlide 0.8s ease forwards; }
+    .gradient-text {
+      background: linear-gradient(90deg, #06b6d4, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: gradientMove 3s linear infinite;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+    .nav-underline {
+      position: relative;
+    }
+    .nav-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background: #3b82f6;
+      transition: width 0.3s ease;
+    }
+    .nav-underline:hover::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-100 to-slate-200 text-black dark:bg-gradient-to-br dark:from-gray-950 dark:via-gray-900 dark:to-black dark:text-white transition duration-500 min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="glass sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-4">
+      <h1 class="text-2xl font-bold gradient-text">RRB Group D Book</h1>
+      <nav class="space-x-6 text-sm sm:text-base flex items-center">
+        <a href="/index.html" class="nav-underline">Home</a>
+        <a href="/syllabus.html" class="nav-underline">Syllabus</a>
+        <a href="/PYQ/pyq.html" class="nav-underline text-blue-400 font-semibold">PYQs</a>
+        <a href="/MockTest/mocks.html" class="nav-underline">Mock Tests</a>
+        <button id="theme-toggle" class="ml-4 p-2 text-xl rounded-full transition hover:bg-gray-700">🌞</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main class="flex-1 py-12 px-4 sm:px-6 lg:px-20 fade-slide">
+    <h2 class="text-4xl font-bold mb-8 text-center gradient-text">Previous Year Questions</h2>
+
+    <!-- Search bar -->
+    <div class="max-w-lg mx-auto mb-8">
+      <input type="text" id="searchInput" placeholder="Search PYQ..."
+        class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-700 dark:bg-gray-800 dark:text-white focus:ring-2 focus:ring-blue-500 focus:outline-none transition">
+    </div>
+
+    <!-- Papers Grid -->
+    <!-- PYQs Grid -->
+<div id="pyqContainer" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  <a href="https://drive.google.com/file/d/1WrXaXk51PElXgEoU5es-3EKUYws7W_jP/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 1</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1kjMRwOdmfeU881nP3p_p5fjU-gcSAgkp/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 2</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1XgRecXl3g_Pv-Aci7QdRCW42kUYvp0uL/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 3</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1IeZhlvPNr40AuJwJ1WQCP8lGFgpSgq44/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 4</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1dpH3o-GLGE9OyrXT1ooiCgMmDLRhe8fp/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 5</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1doRPXAZIh3vnco3z_lj_6UTMBTZ6BBSd/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 6</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1Z_oIxUl8_h8OadHObLezqVx078eQToiU/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 7</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1mIwhd9-RteDluxwrWNRwVCKja6WEc96E/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 8</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1us5ZdU-M0lCzs5GvndamzgF9BhTGKHnD/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 9</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+  <a href="https://drive.google.com/file/d/1GFGHkmCS6H3ckCUZbvcMCmFznNoiVnTO/view" target="_blank" class="glass p-6 rounded-xl text-center font-medium">
+    <p class="text-xl gradient-text">PYQ 10</p>
+    <span class="text-sm opacity-80">View PDF</span>
+  </a>
+</div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6 text-sm mt-auto w-full">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>&copy; 2025 RRB Group D Book. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Theme + Search Script -->
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+    const searchInput = document.getElementById("searchInput");
+    const cards = document.getElementById("pyqContainer").getElementsByTagName("a");
+
+    function applyTheme() {
+      const isDark = localStorage.theme === "dark";
+      root.classList.toggle("dark", isDark);
+      toggleBtn.textContent = isDark ? "🌞" : "🌜";
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      const isDark = root.classList.contains("dark");
+      localStorage.theme = isDark ? "light" : "dark";
+      applyTheme();
+    });
+
+    searchInput.addEventListener("input", () => {
+      const query = searchInput.value.toLowerCase();
+      for (let card of cards) {
+        const text = card.textContent.toLowerCase();
+        card.style.display = text.includes(query) ? "block" : "none";
+      }
+    });
+
+    applyTheme();
+  </script>
+</body>
+</html>

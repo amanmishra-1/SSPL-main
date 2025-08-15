@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes | RRB Group D Book</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: "class" };
+  </script>
+  <style>
+    /* Glassmorphism */
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: all 0.4s ease;
+    }
+    .glass:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* Fade + Slide animation */
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-slide {
+      animation: fadeSlide 0.8s ease forwards;
+    }
+
+    /* Gradient text */
+    .gradient-text {
+      background: linear-gradient(90deg, #06b6d4, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: gradientMove 3s linear infinite;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Navbar underline hover */
+    .nav-underline {
+      position: relative;
+    }
+    .nav-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background: #3b82f6;
+      transition: width 0.3s ease;
+    }
+    .nav-underline:hover::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen bg-gradient-to-br from-slate-100 to-slate-200 text-black dark:bg-gradient-to-br dark:from-gray-950 dark:via-gray-900 dark:to-black dark:text-white transition duration-500">
+
+  <!-- Navbar -->
+  <header class="glass sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-4">
+      <h1 class="text-2xl font-bold gradient-text">RRB Group D Book</h1>
+      <nav class="space-x-6 text-sm sm:text-base flex items-center">
+        <a href="index.html" class="nav-underline">Home</a>
+        <a href="syllabus.html" class="nav-underline">Syllabus</a>
+        <a href="/PYQ/pyq.html" class="nav-underline">PYQs</a>
+        <a href="/MockTest/mocks.html" class="nav-underline">Mock Tests</a>
+        <button id="theme-toggle" class="ml-4 p-2 text-xl rounded-full transition hover:bg-gray-700">🌞</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow py-12 px-4 sm:px-6 lg:px-20 fade-slide">
+    <h2 class="text-3xl font-bold mb-10 text-center gradient-text">Subjects</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      
+      <a href="subjects/math/math.html" class="glass p-6 rounded-2xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold gradient-text">Mathematics</h3>
+        <p class="text-sm mt-2">Number System, BODMAS, Percentages, LCM/HCF, and more.</p>
+      </a>
+
+      <a href="subjects/genral_Intelligence_Reasoning/G_I_R.html" class="glass p-6 rounded-2xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold gradient-text">General Intelligence & Reasoning</h3>
+        <p class="text-sm mt-2">Analogies, coding-decoding, syllogisms, and logical reasoning.</p>
+      </a>
+
+      <a href="subjects/Genral_Science/G_S.html" class="glass p-6 rounded-2xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold gradient-text">General Science</h3>
+        <p class="text-sm mt-2">Physics, Chemistry, and Biology concepts explained simply.</p>
+      </a>
+
+      <a href="subjects/GACA/gaca.html" class="glass p-6 rounded-2xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold gradient-text">General Awareness & Current Affairs</h3>
+        <p class="text-sm mt-2">Latest events, history, geography, and more.</p>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6 text-sm mt-auto w-full">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>&copy; 2025 RRB Group D Book. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Theme Toggle Script -->
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+
+    function applyTheme() {
+      const isDark = localStorage.theme === "dark";
+      root.classList.toggle("dark", isDark);
+      toggleBtn.textContent = isDark ? "🌞" : "🌜";
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      const isDark = root.classList.contains("dark");
+      localStorage.theme = isDark ? "light" : "dark";
+      applyTheme();
+    });
+
+    applyTheme();
+  </script>
+</body>
+</html>

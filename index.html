@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RRB Group D Exam Book</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+    <style>
+      .glass {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        transition: all 0.4s ease;
+      }
+      .glass:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        border-color: rgba(255, 255, 255, 0.4);
+      }
+      @keyframes fadeSlide {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .fade-slide {
+        animation: fadeSlide 0.8s ease forwards;
+      }
+      .gradient-text {
+        background: linear-gradient(90deg, #06b6d4, #3b82f6, #8b5cf6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-size: 200% auto;
+        animation: gradientMove 3s linear infinite;
+      }
+      @keyframes gradientMove {
+        0% {
+          background-position: 0% center;
+        }
+        100% {
+          background-position: 200% center;
+        }
+      }
+      .nav-underline {
+        position: relative;
+      }
+      .nav-underline::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -3px;
+        width: 0%;
+        height: 2px;
+        background: #3b82f6;
+        transition: width 0.3s ease;
+      }
+      .nav-underline:hover::after {
+        width: 100%;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gradient-to-br from-slate-100 to-slate-200 text-black dark:bg-gradient-to-br dark:from-gray-950 dark:via-gray-900 dark:to-black dark:text-white transition duration-500 min-h-screen">
+
+    <div class="flex flex-col min-h-screen">
+
+      <!-- Navbar -->
+     <header class="glass sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-4">
+    <h1 class="text-2xl font-bold gradient-text">RRB Group D Book</h1>
+    <nav class="space-x-6 text-sm sm:text-base flex items-center">
+      <a href="#" class="nav-underline transform-none">Home</a>
+      <a href="syllabus.html" class="nav-underline transform-none">Syllabus</a>
+      <a href="/PYQ/pyq.html" class="nav-underline transform-none">PYQs</a>
+      <a href="/MockTest/mocks.html" class="nav-underline transform-none">Mock Tests</a>
+      <button id="theme-toggle" class="ml-4 p-2 text-xl rounded-full">🌞</button>
+    </nav>
+  </div>
+</header>
+
+
+
+      <!-- Hero Section -->
+      <section class="text-center py-20 px-4 fade-slide">
+        <h2 class="text-5xl font-extrabold mb-4 gradient-text">Ace the RRB Group D Exam</h2>
+        <p class="text-lg max-w-2xl mx-auto opacity-90">
+          Your all-in-one platform for syllabus, previous year papers, mock tests, and more!
+        </p>
+      </section>
+
+      <!-- Main Content -->
+      <main class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-4 pb-16 fade-slide">
+        <a id="exam-pattern" href="marking/index.html" class="glass p-6 rounded-xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-2 gradient-text">Exam Pattern</h3>
+          <p>Understand subject-wise weightage, question count, marks, and time duration clearly.</p>
+        </a>
+
+        <a id="syllabus" href="syllabus.html" class="glass p-6 rounded-xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-2 gradient-text">Syllabus</h3>
+          <p>Get the complete and updated official syllabus in one place.</p>
+        </a>
+
+        <a href="downloads.html" class="glass p-6 rounded-xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-2 gradient-text">Downloads</h3>
+          <p>Free PDFs, topic-wise notes, book recommendations, and more.</p>
+        </a>
+
+        <a id="mock" href="/MockTest/mocks.html" class="glass p-6 rounded-xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-2 gradient-text">Mock Tests</h3>
+          <p>Practice the mock tests to boost confidence.</p>
+        </a>
+
+        <a id="pyq" href="/PYQ/pyq.html" class="glass p-6 rounded-xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-2 gradient-text">Previous Year Papers</h3>
+          <p>Access real RRB PYQs with detailed solutions for all topics.</p>
+        </a>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-gray-800 text-white text-center py-6 text-sm mt-auto w-full">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>&copy; 2025 RRB Group D Book. All rights reserved.</p>
+    </div>
+  </footer>
+    </div>
+
+    <!-- Theme Toggle Script -->
+    <script>
+      const toggleBtn = document.getElementById("theme-toggle");
+      const root = document.documentElement;
+
+      function applyTheme() {
+        const isDark = localStorage.theme === "dark";
+        root.classList.toggle("dark", isDark);
+        toggleBtn.textContent = isDark ? "🌞" : "🌜";
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        const isDark = root.classList.contains("dark");
+        localStorage.theme = isDark ? "light" : "dark";
+        applyTheme();
+      });
+
+      applyTheme();
+    </script>
+  </body>
+</html>

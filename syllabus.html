@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Syllabus</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: "class" };
+  </script>
+  <style>
+    /* Glass effect */
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: all 0.4s ease;
+    }
+    .glass:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    /* Gradient text animation */
+    .gradient-text {
+      background: linear-gradient(90deg, #06b6d4, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: gradientMove 4s linear infinite;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Navbar underline animation */
+    .nav-underline {
+      position: relative;
+    }
+    .nav-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background: #3b82f6;
+      transition: width 0.3s ease;
+    }
+    .nav-underline:hover::after {
+      width: 100%;
+    }
+
+    /* Fade-slide animation */
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-slide {
+      animation: fadeSlide 0.8s ease forwards;
+    }
+
+    /* List hover effect */
+    li:hover {
+      color: #3b82f6;
+      transform: translateX(5px);
+      transition: all 0.2s ease;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-100 to-slate-200 text-black dark:bg-gradient-to-br dark:from-gray-950 dark:via-gray-900 dark:to-black dark:text-white transition duration-500 min-h-screen">
+
+  <!-- Navbar -->
+  <header class="glass sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-4">
+      <h1 class="text-2xl font-bold gradient-text">RRB Group D Book</h1>
+      <nav class="space-x-6 text-sm sm:text-base flex items-center">
+        <a href="index.html" class="nav-underline">Home</a>
+        <a href="#syllabus" class="nav-underline">Syllabus</a>
+        <a href="/PYQ/pyq.html" class="nav-underline">PYQs</a>
+        <a href="/MockTest/mocks.html" class="nav-underline">Mock Tests</a>
+        <button id="theme-toggle" class="ml-4 p-2 text-xl rounded-full transition hover:bg-gray-700">🌞</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Syllabus Section -->
+  <section id="syllabus" class="py-16 px-4 max-w-7xl mx-auto fade-slide">
+    <h2 class="text-4xl font-extrabold mb-10 text-center pb-4 border-b border-gray-300 dark:border-gray-700 gradient-text">
+      RRB Group D Syllabus
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+      <!-- Mathematics -->
+      <div class="glass p-6 rounded-xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-4 gradient-text">Mathematics</h3>
+        <ul class="list-disc list-inside space-y-1 text-sm">
+          <li>Number System</li>
+          <li>BODMAS</li>
+          <li>Decimals and Fractions</li>
+          <li>LCM and HCF</li>
+          <li>Ratio and Proportion</li>
+          <li>Percentages</li>
+          <li>Mensuration</li>
+          <li>Time and Work</li>
+          <li>Time and Distance</li>
+          <li>Simple and Compound Interest</li>
+          <li>Profit and Loss</li>
+          <li>Algebra</li>
+          <li>Geometry and Trigonometry</li>
+          <li>Elementary Statistics</li>
+          <li>Square Root</li>
+          <li>Age Calculations</li>
+          <li>Calendar & Clock</li>
+          <li>Pipes & Cistern</li>
+        </ul>
+      </div>
+
+      <!-- Reasoning -->
+      <div class="glass p-6 rounded-xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-4 gradient-text">General Intelligence and Reasoning</h3>
+        <ul class="list-disc list-inside space-y-1 text-sm">
+          <li>Analogies</li>
+          <li>Alphabetical and Number Series</li>
+          <li>Coding and Decoding</li>
+          <li>Mathematical Operations</li>
+          <li>Relationships</li>
+          <li>Syllogism</li>
+          <li>Jumbling</li>
+          <li>Venn Diagram</li>
+          <li>Data Interpretation and Sufficiency</li>
+          <li>Conclusions and Decision Making</li>
+          <li>Similarities and Differences</li>
+          <li>Analytical Reasoning</li>
+          <li>Classification</li>
+          <li>Directions</li>
+          <li>Statement – Arguments and Assumptions</li>
+        </ul>
+      </div>
+
+      <!-- Science -->
+      <div class="glass p-6 rounded-xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-4 gradient-text">General Science</h3>
+        <ul class="list-disc list-inside space-y-1 text-sm">
+          <li>Physics (up to 10th standard CBSE syllabus)</li>
+          <li>Chemistry (up to 10th standard CBSE syllabus)</li>
+          <li>Life Sciences (up to 10th standard CBSE syllabus)</li>
+          <li>Basic concepts of Science and Technology</li>
+          <li>Environmental Science</li>
+        </ul>
+      </div>
+
+      <!-- Awareness -->
+      <div class="glass p-6 rounded-xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-4 gradient-text">General Awareness and Current Affairs</h3>
+        <ul class="list-disc list-inside space-y-1 text-sm">
+          <li>Science & Technology</li>
+          <li>Sports</li>
+          <li>Culture</li>
+          <li>Personalities</li>
+          <li>Economics</li>
+          <li>Politics</li>
+          <li>Indian History</li>
+          <li>Geography</li>
+          <li>Indian Polity</li>
+          <li>Current Events (National and International)</li>
+          <li>Important Schemes and Policies</li>
+          <li>Books and Authors</li>
+          <li>Awards and Honors</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6 text-sm mt-auto w-full">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>&copy; 2025 RRB Group D Book. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Theme Toggle Script -->
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+    function applyTheme() {
+      const isDark = localStorage.theme === "dark";
+      root.classList.toggle("dark", isDark);
+      toggleBtn.textContent = isDark ? "🌞" : "🌜";
+    }
+    toggleBtn.addEventListener("click", () => {
+      localStorage.theme = root.classList.contains("dark") ? "light" : "dark";
+      applyTheme();
+    });
+    applyTheme();
+  </script>
+</body>
+</html>
